@@ -1,13 +1,54 @@
 
 :root {
-  font-family: Arial, sans-serif;
-  color: #243247;
-  background-color: #f4f7fb;
+  /* Brand Colors */
+  --primary-color: #2563eb;
+  --secondary-color: #7c3aed;
+  --accent-color: #06b6d4;
+
+  /* Background Colors */
+  --bg-color: #f4f7fb;
+  --surface-color: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.85);
+
+  /* Text Colors */
+  --text-color: #243247;
+  --muted-color: #64748b;
+
+  /* Typography */
+  --font-family: Arial, sans-serif;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 28px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows */
+  --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  /* Transitions */
+  --transition: 0.3s ease;
+
+  /* Existing Global Styles */
+  font-family: var(--font-family);
+  color: var(--text-color);
+  background-color: var(--bg-color);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
 
 * {
   box-sizing: border-box;
@@ -41,3 +82,14 @@ button,
 input {
   font: inherit;
 }
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --bg-color: #111827;
+  --surface-color: #1f2937;
+  --card-bg: rgba(31, 41, 55, 0.9);
+  --text-color: #f9fafb;
+  --muted-color: #cbd5e1;
+  --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
